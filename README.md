@@ -1,81 +1,60 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f19,100:1f6feb&height=180&section=header&text=Raghu%20Sasidhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Generative%20AI%20Engineer%20%C2%B7%20AI%20Product%20Developer&descSize=16&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f19,100:1f6feb&height=180&section=header&text=Raghu%20Sasidhar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20ML%20Student%20%C2%B7%20AI%20Product%20Builder&descSize=16&descAlignY=58" width="100%" alt="header" />
 
-### 👋 Hi, I'm Raghu
+## Hi, I'm Raghu 👋
 
-I build **end-to-end AI products** — agents, pipelines and the interfaces around them — aimed at real problems in **fintech** and **civic / public-good** systems.
+I'm a **B.Tech Computer Science & Engineering (AI & ML) student, Class of 2028**, at NRI Institute of Technology, Vijayawada.
 
-B.Tech CSE (AI & ML) student at NRI Institute of Technology, Vijayawada · Class of 2028
+I build AI applications, applied machine learning experiments and data analytics projects with a particular interest in **GenAI, fintech and civic technology**. I enjoy taking an idea from a problem statement to a working implementation or a clearly scoped prototype.
 
----
-
-### 🔭 What I work on
-
-- 🤖 **Agentic systems** — multi-agent pipelines (planner → writer → critic style) built with AutoGen, Microsoft Agent Framework and the NVIDIA NIM stack
-- 💹 **AI for finance** — spend intelligence, equity research copilots, RL-based trading research on NSE equities
-- 🏛️ **Civic tech** — land records, legal/judgment intelligence, career tools for first-generation job seekers
-- 🎨 **Product + design** — dark, cinematic UIs that make the demo land in the first ten seconds
+**Open to internships in AI/ML, GenAI engineering, data analytics and AI product development.**
 
 ---
 
-### 🚀 Featured projects
+## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[VERIDIAN](#)** | Autonomous vendor-spend leakage recovery: audits invoices against contract baselines, flags duplicate bills and rate hikes, drafts negotiation playbooks and tracks recovered savings | Claude API, agent pipeline |
-| **[Vichar2Karya](#)** | Judgment intelligence pipeline for court judgments, built for Karnataka's Centre for e-Governance (AI for Bharat 2) | React, FastAPI, Claude API, Firebase |
-| **[NetTwin](#)** | AI digital twin for data-center networks: GNN → LSTM → RL reroute policy with a Dijkstra fallback and a 5-sigma DDoS detector. The ML stages are simulated; the architecture is built to accept trained weights | React, WebSockets, SQLite, Python |
-| **[MeshShare](#)** | Mesh-topology file sharing with a live chunk → relay → reassemble demo | Web |
+| Project | What I've implemented | Technologies |
+| --- | --- | --- |
+| [**AETHER — Knowledge Assistant**](https://github.com/RaghuSasidhar/rag-knowledge-assistant) | Document ingestion, chunking, local embeddings, FAISS retrieval, selectable LLM providers and a source-passage inspector. | Python, FastAPI, LangChain, FAISS, Hugging Face |
+| [**SkinScan**](https://github.com/RaghuSasidhar/SkinScan) | Educational image-classification prototype with hand-engineered features, distance-weighted KNN, a training/evaluation script and Streamlit interface. | Python, OpenCV, scikit-image, scikit-learn |
+| [**Pulse**](https://github.com/RaghuSasidhar/pulse-community-platform) | Community-health reporting and area-level visualization prototype with Supabase-backed records and structured English/Telugu AI summaries. | React, TypeScript, Supabase, Zod, Leaflet |
+| [**Personal Finance Analytics**](https://github.com/RaghuSasidhar/personal-finance-analytics-dashboard) | Python data pipeline for 200 example transactions, category/monthly summaries, linear-regression expense forecasting and a Power BI dashboard. | Python, pandas, scikit-learn, Power BI |
+| [**PromptPix**](https://github.com/RaghuSasidhar/PromptPix) | Multimodal prompt generation, editing, structured model feedback and image generation with single and batch workflows. | React, TypeScript, Gemini, Imagen |
+| [**Vichar2Karya**](https://github.com/RaghuSasidhar/vichar2karya) | Court-judgment review workflow prototype demonstrating intake, structured mock-case review, human verification and records export. | React, Zustand, Vite |
+| [**Veridian**](https://github.com/RaghuSasidhar/veridian) | Hackathon proof of concept for vendor-spend review, using simulated anomaly data, approval workflows and a recovery-tracking interface. | React, JavaScript, Claude API |
 
----
-
-### 📄 Research
-
-- **Hybrid Transformer–PPO framework for algorithmic trading** on NSE equities — deep reinforcement learning for financial markets
-- Currently exploring **hallucination and error attribution in LLM agents**
+See each repository's README for setup, implementation details and current limitations.
 
 ---
 
-### 🧭 Interests & what I'm exploring
+## Technical skills
 
-- ⚖️ **Responsible AI** — building AI systems that are trustworthy, transparent and safe to deploy
-- 🧩 **Other roles and careers in AI and tech** — actively exploring paths beyond my current focus
-- 🧠 Psychology and cognitive science · 🎬 cinematic UI design · 🎵 music
+**Languages used in projects:** Python · JavaScript · TypeScript
 
----
-### 🏆 Hackathons & programs
+**Applied AI & ML:** scikit-learn · OpenCV · feature engineering · LLM APIs · prompt engineering · retrieval-augmented generation · FAISS
 
-· ET-AI 2026 semi-finalist · India Agentic AI Open Hackathon  · Microsoft Elevate Power BI internship 
+**Web & data:** React · FastAPI · Supabase · pandas · Power BI · Git/GitHub
 
----
-
-### 🛠️ Toolbox
-
-![Python](https://img.shields.io/badge/Python-0b0f19?style=for-the-badge&logo=python&logoColor=3776AB)
-![FastAPI](https://img.shields.io/badge/FastAPI-0b0f19?style=for-the-badge&logo=fastapi&logoColor=009688)
-![React](https://img.shields.io/badge/React-0b0f19?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-0b0f19?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Firebase](https://img.shields.io/badge/Firebase-0b0f19?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![D3.js](https://img.shields.io/badge/D3.js-0b0f19?style=for-the-badge&logo=d3dotjs&logoColor=F9A03C)
-![PyTorch](https://img.shields.io/badge/PyTorch-0b0f19?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![Power BI](https://img.shields.io/badge/Power_BI-0b0f19?style=for-the-badge&logo=powerbi&logoColor=F2C811)
-
-**AI / agents:** Claude API · AutoGen · Microsoft Agent Framework · NVIDIA NIM & AgentIQ · Ollama
-**Learning now:** TypeScript · LangChain · LangGraph
+**Exploring:** AutoGen · Microsoft Agent Framework · NVIDIA NIM · Ollama · LangGraph · agent evaluation
 
 ---
 
-### 📈 GitHub stats
+## Research & interests
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RaghuSasidhar&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaghuSasidhar&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-</p>
+- Applied AI for financial and civic workflows
+- Hybrid Transformer–PPO approaches to financial-market modeling
+- LLM hallucination, evaluation and error attribution
+- Network digital twins, distributed systems and responsible AI
+- Product design, usability and human-centered AI interfaces
+
+## Hackathons & programs
+
+- ET-AI 2026 — Semifinalist
+- India Agentic AI Open Hackathon — Participant
+- Microsoft Elevate — Power BI program
 
 ---
 
-### 🤝 Let's connect
-
-Open to internships, collaborations and new paths in **GenAI engineering** and **fintech**.
+## Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0f19?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/mamillapalli-c-s-raghu-sasidhar-29894b357)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0b0f19?style=for-the-badge&logo=vercel&logoColor=white)](https://raghusasidhar.vercel.app/)
